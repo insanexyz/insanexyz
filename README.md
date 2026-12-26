@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:003b00&height=2&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;web+dev+%2F+linux+%2F+cybersecurity;main+focus%3A+cybersecurity" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity" alt="typing animation" />
 
 </div>
 
@@ -11,8 +11,16 @@ insanexyz@github:~$ cat profile.txt
 name      : Insane
 location  : Mountains
 site      : insane1337.xyz
-focus     : cybersecurity (main), web development, linux
-status    : learning
+learning  : web development, linux, cybersecurity
+```
+
+```console
+insanexyz@github:~$ cat system.txt
+os        : CachyOS (Arch Linux)
+editor    : zed / emacs / vim
+wm        : niri + noctalia
+keyboard  : mechanical
+ip        : same as yours :p
 ```
 
 ```console
@@ -25,13 +33,6 @@ insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweepe
 - [`404-Final-Boss`](https://github.com/insanexyz/404-Final-Boss) — discord bot for 404 server
 - [`poke-view`](https://github.com/insanexyz/poke-view)
 - [`minesweeper-in-java`](https://github.com/insanexyz/minesweeper-in-java)
-
-```console
-insanexyz@github:~$ cat focus.sh
-#!/bin/bash
-main_focus="Cybersecurity"
-learning=("Web Development" "Linux")
-```
 
 <div align="center">
 
