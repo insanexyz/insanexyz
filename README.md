@@ -25,31 +25,6 @@ ip        : same as yours :p
 ```
 
 ```console
-insanexyz@github:~$ ls desk/
-doom-slayer-figure
-```
-
-```text
-       __________
-      /  ______  \
-     /  / ____ \  \
-    |  | | DOOM | |
-    |  | |______| |
-     \  \______/  /
-  ____\__________/____
- / ___|  __  __  |___ \
-| |   | |  ||  | |   | |
-| |___|_|__||__|_|___| |
- \____/  |    |  \____/
-        /|    |\
-       / |____| \
-      /_/|    |\_\
-     |_| |____| |_|
-    (___)      (___)
-      [doom slayer figure]
-```
-
-```console
 insanexyz@github:~$ ls active_projects/
 insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweeper-in-java/
 ```
