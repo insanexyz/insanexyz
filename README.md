@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:003b00&height=2&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Iosevka&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity;game%3A+DOOM" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Iosevka&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity" alt="typing animation" />
 
 </div>
 
@@ -37,7 +37,7 @@ insane1337-website/   dotfiles-yadm/    poke-view/   minesweeper-in-java/
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,bash,python,html,css,js,git,github,vim&theme=dark&perline=9" alt="tools" />
+<img src="https://skillicons.dev/icons?i=linux,bash,c,python,html,css,js,git,github,vim&theme=dark&perline=9" alt="tools" />
 
 <br/>
 <br/>
