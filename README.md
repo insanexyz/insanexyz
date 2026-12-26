@@ -52,6 +52,19 @@ insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweepe
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=insanexyz&bg_color=0d1117&color=00ff41&line=00ff41&point=9fef00&area=true&hide_border=true" width="95%" alt="activity graph" />
 
+</div>
+
+```console
+insanexyz@github:~$ ./pacman --eat-contributions
+```
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insanexyz/insanexyz/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/insanexyz/insanexyz/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/insanexyz/insanexyz/output/pacman-contribution-graph.svg">
+  </picture>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:003b00,100:0d1117&height=2&section=footer" width="100%" alt="" />
 
 </div>
