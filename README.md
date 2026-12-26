@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:003b00&height=2&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity;game%3A+DOOM" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Iosevka&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity;game%3A+DOOM" alt="typing animation" />
 
 </div>
 
@@ -12,26 +12,26 @@ name      : Insane
 location  : Mountains
 site      : insane1337.xyz
 learning  : web development, linux, cybersecurity
-interests : DOOM
+fav_game  : DOOM and Factorio
 ```
 
 ```console
 insanexyz@github:~$ cat system.txt
+pc        : Von Neumann one
 os        : CachyOS (Arch Linux)
 editor    : zed / emacs / vim
 wm        : niri + noctalia
-keyboard  : mechanical
+keyboard  : mechanical one
 ip        : same as yours :p
 ```
 
 ```console
 insanexyz@github:~$ ls active_projects/
-insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweeper-in-java/
+insane1337-website/   dotfiles-yadm/    poke-view/   minesweeper-in-java/
 ```
 
 - [`insane1337-website`](https://github.com/insanexyz/insane1337-website) — Simple website I own
 - [`dotfiles-yadm`](https://github.com/insanexyz/dotfiles-yadm)
-- [`404-Final-Boss`](https://github.com/insanexyz/404-Final-Boss) — discord bot for 404 server
 - [`poke-view`](https://github.com/insanexyz/poke-view)
 - [`minesweeper-in-java`](https://github.com/insanexyz/minesweeper-in-java)
 
@@ -64,7 +64,7 @@ insanexyz@github:~$ ./slayer --clear-horde
 
 <br/>
 
-<sub>made by insane and opencode <3</sub>
+<sub>made by Insane and opencode <3</sub>
 
 <br/>
 
