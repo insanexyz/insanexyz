@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:003b00&height=2&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;linux+%2F+web+dev+%2F+cybersecurity;game%3A+DOOM" alt="typing animation" />
 
 </div>
 
@@ -12,6 +12,7 @@ name      : Insane
 location  : Mountains
 site      : insane1337.xyz
 learning  : web development, linux, cybersecurity
+interests : DOOM
 ```
 
 ```console
@@ -21,6 +22,31 @@ editor    : zed / emacs / vim
 wm        : niri + noctalia
 keyboard  : mechanical
 ip        : same as yours :p
+```
+
+```console
+insanexyz@github:~$ ls desk/
+doom-slayer-figure
+```
+
+```text
+       __________
+      /  ______  \
+     /  / ____ \  \
+    |  | | DOOM | |
+    |  | |______| |
+     \  \______/  /
+  ____\__________/____
+ / ___|  __  __  |___ \
+| |   | |  ||  | |   | |
+| |___|_|__||__|_|___| |
+ \____/  |    |  \____/
+        /|    |\
+       / |____| \
+      /_/|    |\_\
+     |_| |____| |_|
+    (___)      (___)
+      [doom slayer figure]
 ```
 
 ```console
@@ -51,19 +77,19 @@ insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweepe
 </div>
 
 ```console
-insanexyz@github:~$ ./pacman --eat-contributions
+insanexyz@github:~$ ./slayer --clear-horde
 ```
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insanexyz/insanexyz/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/insanexyz/insanexyz/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/insanexyz/insanexyz/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insanexyz/insanexyz/output/galaga-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/insanexyz/insanexyz/output/galaga-contribution-graph.svg">
+    <img alt="contribution graph game" src="https://raw.githubusercontent.com/insanexyz/insanexyz/output/galaga-contribution-graph.svg">
   </picture>
 
 <br/>
 
-<sub>made by insane and opencode &lt;3</sub>
+<sub>made by insane and opencode <3</sub>
 
 <br/>
 
