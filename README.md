@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:003b00&height=2&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;web+dev+%2F+linux+%2F+cybersecurity;main+focus%3A+cybersecurity;learn.+build.+break.+secure." alt="typing animation" />
-
-<sub>`user@github:~$` building skills, one shell at a time</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2200&pause=900&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami;insanexyz;web+dev+%2F+linux+%2F+cybersecurity;main+focus%3A+cybersecurity" alt="typing animation" />
 
 </div>
 
@@ -18,12 +16,21 @@ status    : learning
 ```
 
 ```console
+insanexyz@github:~$ ls active_projects/
+insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweeper-in-java/
+```
+
+- [`insane1337-website`](https://github.com/insanexyz/insane1337-website) — Simple website I own
+- [`dotfiles-yadm`](https://github.com/insanexyz/dotfiles-yadm)
+- [`404-Final-Boss`](https://github.com/insanexyz/404-Final-Boss) — discord bot for 404 server
+- [`poke-view`](https://github.com/insanexyz/poke-view)
+- [`minesweeper-in-java`](https://github.com/insanexyz/minesweeper-in-java)
+
+```console
 insanexyz@github:~$ cat focus.sh
 #!/bin/bash
 main_focus="Cybersecurity"
-learning=("Web Development" "Linux" "Cybersecurity")
-
-echo "learn. build. break. secure."
+learning=("Web Development" "Linux")
 ```
 
 <div align="center">
@@ -41,6 +48,8 @@ echo "learn. build. break. secure."
 <img src="https://streak-stats.demolab.com?user=insanexyz&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=9FEF00&dates=6E7681&currStreakNum=9FEF00&sideNums=9FEF00" alt="streak" />
 
 <br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=insanexyz&bg_color=0d1117&color=00ff41&line=00ff41&point=9fef00&area=true&hide_border=true" width="95%" alt="activity graph" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:003b00,100:0d1117&height=2&section=footer" width="100%" alt="" />
 
