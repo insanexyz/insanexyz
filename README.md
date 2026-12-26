@@ -42,8 +42,8 @@ insane1337-website/   dotfiles-yadm/   404-Final-Boss/   poke-view/   minesweepe
 <br/>
 <br/>
 
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=insanexyz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=9fef00&icon_color=00ff41&ring_color=00ff41" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=insanexyz&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=9fef00" alt="Top languages" />
+<img height="160" src="https://github-stats-extended.vercel.app/api?username=insanexyz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=9fef00&icon_color=00ff41&ring_color=00ff41" alt="GitHub stats" />
+<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=insanexyz&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=9fef00" alt="Top languages" />
 
 <br/>
 
